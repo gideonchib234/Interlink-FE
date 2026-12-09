@@ -1,12 +1,12 @@
-import heroImage from '../assets/hero.png';
+import marketplaceImage from '../assets/les-taylor-marketplace.jpg';
 
 export function MarketplaceHero() {
   return (
     <section className="relative flex min-h-[600px] w-full items-center overflow-hidden bg-gray-900">
       <img
-        src={heroImage}
-        alt=""
-        className="absolute inset-0 h-full w-full object-cover object-center opacity-75"
+        src={marketplaceImage}
+        alt="Three Interlink community members"
+        className="absolute inset-0 h-full w-full object-cover object-[center_35%]"
       />
       <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/45 to-transparent" />
 
