@@ -152,7 +152,8 @@ export function ItlxWalletSection() {
               ))}
             </div>
 
-            <div className="relative z-10 mx-auto w-[250px] rounded-t-[34px] border-[5px] border-white/80 bg-white px-3.5 pb-6 pt-2.5 shadow-xl sm:w-[270px]">
+            <div className="relative z-10 mx-auto h-[370px] w-[250px] sm:w-[270px]">
+              <div className="absolute left-1/2 top-0 w-[250px] origin-top -translate-x-1/2 scale-[0.8] rounded-t-[34px] border-[5px] border-white/80 bg-white px-3.5 pb-6 pt-2.5 shadow-xl sm:w-[270px]">
               <div className="mb-2 flex items-center justify-between px-1 text-[10px] font-semibold text-gray-900">
                 <span>9:41</span>
                 <div className="h-3.5 w-16 rounded-full bg-black" />
@@ -292,6 +293,7 @@ export function ItlxWalletSection() {
                 <span className="font-semibold text-[#635BFF]">Trade</span>
                 <span>Assets</span>
                 <span>Profile</span>
+              </div>
               </div>
             </div>
 

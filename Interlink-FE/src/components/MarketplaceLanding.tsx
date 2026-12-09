@@ -1,5 +1,8 @@
 import { InstitutionalCredibility } from './InstitutionalCredibility';
+import { InterlinkChainSection } from './InterlinkChainSection';
 import { InterlinkAppSection } from './InterlinkAppSection';
+import { DownloadHeroSection } from './DownloadHeroSection';
+import { MiningAppShowcase } from './MiningAppShowcase';
 import { ItlxWalletSection } from './ItlxWalletSection';
 import { MarketplaceHeader } from './MarketplaceHeader';
 import { MarketplaceHero } from './MarketplaceHero';
@@ -18,6 +21,9 @@ export function MarketplaceLanding() {
         <PaymentRails />
         <InterlinkAppSection />
         <ItlxWalletSection />
+        <InterlinkChainSection />
+        <DownloadHeroSection />
+        <MiningAppShowcase />
       </main>
     </div>
   );
