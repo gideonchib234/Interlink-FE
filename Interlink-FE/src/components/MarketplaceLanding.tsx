@@ -6,7 +6,8 @@ import { MiningAppShowcase } from './MiningAppShowcase';
 import { ItlxWalletSection } from './ItlxWalletSection';
 import { MarketplaceHeader } from './MarketplaceHeader';
 import { MarketplaceHero } from './MarketplaceHero';
-import { PaymentRails } from './PaymentRails';
+import { LatestReleases } from './LatestReleases';
+import { HomeHighlightsCarousel } from './HomeHighlightsCarousel';
 
 export function MarketplaceLanding() {
   return (
@@ -18,12 +19,13 @@ export function MarketplaceLanding() {
       <main>
         <MarketplaceHero />
         <InstitutionalCredibility />
-        <PaymentRails />
+        <HomeHighlightsCarousel />
         <InterlinkAppSection />
         <ItlxWalletSection />
         <InterlinkChainSection />
         <DownloadHeroSection />
         <MiningAppShowcase />
+        <LatestReleases />
       </main>
     </div>
   );

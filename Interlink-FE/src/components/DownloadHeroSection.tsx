@@ -1,9 +1,11 @@
-import { Download, Play, Smartphone } from 'lucide-react';
+import appleLogo from '../assets/apple-logo.png';
+import googlePlayLogo from '../assets/google-play.png';
+import apkPureLogo from '../assets/apkpure-logo.png';
 
-const downloadOptions = [
-  { label: 'App Store', icon: Smartphone },
-  { label: 'Google Play', icon: Play },
-  { label: 'APK Pure', icon: Download },
+const downloadOptions: { label: string; image: string }[] = [
+  { label: 'Apple store', image: appleLogo },
+  { label: 'Google Play', image: googlePlayLogo },
+  { label: 'APK Pure', image: apkPureLogo },
 ];
 
 export function DownloadHeroSection() {
@@ -27,13 +29,23 @@ export function DownloadHeroSection() {
         </p>
 
         <div className="mt-8 flex flex-wrap gap-3">
-          {downloadOptions.map(({ label, icon: Icon }) => (
+          {downloadOptions.map(({ label, image }) => (
             <a
               key={label}
               href="#wallet"
               className="inline-flex min-w-[142px] items-center justify-center gap-2.5 rounded-xl border border-[#E8E6EF] bg-white px-5 py-3 text-sm font-semibold text-[#171522] transition-colors hover:border-[#C8C0FF] hover:bg-[#FCFBFF]"
             >
-              <Icon className="h-4 w-4 text-[#635BFF]" aria-hidden="true" />
+              <img
+                src={image}
+                alt=""
+                className={
+                  label === 'Google Play'
+                    ? 'h-6 w-6 object-contain'
+                    : label === 'APK Pure'
+                      ? 'h-6 w-6 object-contain'
+                      : 'h-4 w-4 object-contain'
+                }
+              />
               {label}
             </a>
           ))}

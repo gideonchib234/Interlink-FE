@@ -1,14 +1,15 @@
+import interlinkWordmark from '../assets/interlink-wordmark.png';
+
 export function MarketplaceHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-gray-100 bg-white/95 backdrop-blur-sm">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6">
         <a href="#home" className="flex items-center gap-2.5">
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#6C5CE7] text-lg font-bold text-white shadow-sm">
-            I
-          </div>
-          <span className="text-xl font-bold tracking-tight text-[#1E1B4B]">
-            InterLink
-          </span>
+          <img
+            src={interlinkWordmark}
+            alt="InterLink"
+            className="h-10 w-auto object-contain"
+          />
         </a>
 
         <nav className="hidden items-center gap-9 text-sm font-medium text-gray-700 md:flex">

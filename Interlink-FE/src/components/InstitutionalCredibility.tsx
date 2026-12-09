@@ -1,3 +1,7 @@
+import awsStartupsLogo from '../assets/aws-startups.png';
+import nistLogo from '../assets/nist-logo.png';
+import nyseLogo from '../assets/nyse-logo.png';
+
 export function InstitutionalCredibility() {
   return (
     <section id="about" className="bg-white px-6 py-24 text-center">
@@ -21,8 +25,13 @@ export function InstitutionalCredibility() {
           <div className="flex h-16 items-center justify-center rounded-xl border border-gray-100 bg-[#F8F9FB] px-4 text-xs font-bold tracking-tight text-gray-800">
             NEW TO THE STREET
           </div>
-          <div className="flex h-16 items-center justify-center rounded-xl border border-gray-100 bg-[#F8F9FB] px-4 text-sm font-bold text-gray-800">
-            aws <span className="ml-1 font-normal text-gray-500">startups</span>
+          <div className="flex h-16 items-center justify-center rounded-xl border border-gray-100 bg-[#F8F9FB] px-4">
+            <img
+              src={awsStartupsLogo}
+              alt="AWS"
+              className="h-8 w-auto object-contain"
+            />
+            <span className="ml-1 text-sm font-normal text-gray-500">startups</span>
           </div>
           <div className="flex h-16 items-center justify-center rounded-xl border border-gray-100 bg-[#F8F9FB] px-4 text-sm font-semibold text-gray-700">
             <span className="font-bold text-blue-500">G</span>
@@ -33,14 +42,14 @@ export function InstitutionalCredibility() {
             <span className="font-bold text-red-500">e</span>
             <span className="ml-1.5 font-normal text-gray-500">for Startups</span>
           </div>
-          <div className="flex h-16 items-center justify-center rounded-xl border border-gray-100 bg-[#F8F9FB] px-4 text-xl font-black tracking-wider text-gray-900">
-            NIST
+          <div className="flex h-16 items-center justify-center rounded-xl border border-gray-100 bg-[#F8F9FB] px-4">
+            <img src={nistLogo} alt="NIST" className="h-8 w-auto object-contain" />
           </div>
         </div>
 
         <div className="flex justify-center">
-          <div className="flex h-16 w-44 items-center justify-center rounded-xl border border-gray-100 bg-[#F8F9FB] px-4 text-lg font-bold tracking-wide text-gray-900">
-            NYSE <span className="-mt-2 ml-0.5 text-xs text-[#00A3E0]">┐</span>
+          <div className="flex h-16 w-44 items-center justify-center rounded-xl border border-gray-100 bg-[#F8F9FB] px-4">
+            <img src={nyseLogo} alt="NYSE" className="h-10 w-full object-contain" />
           </div>
         </div>
       </div>
