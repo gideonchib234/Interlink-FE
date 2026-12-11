@@ -1,4 +1,4 @@
-import interlinkWordmark from '../assets/interlink-wordmark.png';
+import interlinkWordmark from '../../../assets/interlink-wordmark.png';
 
 export function MarketplaceHeader() {
   return (

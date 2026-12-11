@@ -1,6 +1,6 @@
-import awsStartupsLogo from '../assets/aws-startups.png';
-import nistLogo from '../assets/nist-logo.png';
-import nyseLogo from '../assets/nyse-logo.png';
+import awsStartupsLogo from '../../../assets/aws-startups.png';
+import nistLogo from '../../../assets/nist-logo.png';
+import nyseLogo from '../../../assets/nyse-logo.png';
 
 export function InstitutionalCredibility() {
   return (

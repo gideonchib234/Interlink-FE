@@ -1,8 +1,8 @@
 import { ChevronLeft, ChevronRight, ArrowRight } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import buildersImage from '../assets/feature-builders.png';
-import recognitionImage from '../assets/feature-recognition.png';
-import miningImage from '../assets/feature-mining.png';
+import buildersImage from '../../../assets/feature-builders.png';
+import recognitionImage from '../../../assets/feature-recognition.png';
+import miningImage from '../../../assets/feature-mining.png';
 
 const slides = [
   {

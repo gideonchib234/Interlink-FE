@@ -1,4 +1,5 @@
-import marketplaceImage from '../assets/les-taylor-marketplace.jpg';
+import marketplaceImage from '../../../assets/les-taylor-marketplace.jpg';
+import { Link } from 'react-router-dom';
 
 export function MarketplaceHero() {
   return (
@@ -27,12 +28,12 @@ export function MarketplaceHero() {
             <button className="cursor-pointer rounded-full bg-[#18181B] px-7 py-3.5 text-sm font-semibold text-white transition-all hover:bg-black">
               Download
             </button>
-            <button className="cursor-pointer rounded-full bg-[#6C5CE7] px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-all hover:bg-[#5A4BD1]">
+            <Link to="/wt/mine" className="rounded-full bg-[#6C5CE7] px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-all hover:bg-[#5A4BD1]">
               Activate Marketplace
-            </button>
-            <button className="cursor-pointer rounded-full bg-[#6C5CE7] px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-all hover:bg-[#5A4BD1]">
+            </Link>
+            <Link to="/wt/validate" className="rounded-full bg-[#6C5CE7] px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-all hover:bg-[#5A4BD1]">
               Wallet activation
-            </button>
+            </Link>
           </div>
         </div>
       </div>

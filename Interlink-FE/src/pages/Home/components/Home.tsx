@@ -1,4 +1,4 @@
-import { MarketplaceLanding } from '../components/MarketplaceLanding';
+import { MarketplaceLanding } from './MarketplaceLanding';
 
 function SocialIcon({ name }: { name: string }) {
   const icons: Record<string, string> = {

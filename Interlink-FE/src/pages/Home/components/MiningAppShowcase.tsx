@@ -1,4 +1,4 @@
-import miningAppShowcaseImage from '../assets/mining-app-showcase.png';
+import miningAppShowcaseImage from '../../../assets/mining-app-showcase.png';
 
 export function MiningAppShowcase() {
   return (

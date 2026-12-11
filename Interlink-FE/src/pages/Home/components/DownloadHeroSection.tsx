@@ -1,6 +1,6 @@
-import appleLogo from '../assets/apple-logo.png';
-import googlePlayLogo from '../assets/google-play.png';
-import apkPureLogo from '../assets/apkpure-logo.png';
+import appleLogo from '../../../assets/apple-logo.png';
+import googlePlayLogo from '../../../assets/google-play.png';
+import apkPureLogo from '../../../assets/apkpure-logo.png';
 
 const downloadOptions: { label: string; image: string }[] = [
   { label: 'Apple store', image: appleLogo },
